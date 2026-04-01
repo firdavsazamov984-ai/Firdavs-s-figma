@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrigo Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-grid">
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>Nutrigo</span>
+            </div>
+            <nav class="nav-list">
+                <a href="#" class="nav-link">Dashboard</a>
+                <a href="#" class="nav-link">Calendar</a>
+                <a href="#" class="nav-link active">Healthy Menu</a>
+                <a href="#" class="nav-link">Meal Plan</a>
+                <a href="#" class="nav-link">Progress</a>
+            </nav>
+            <div class="promo-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/3523/3523063.png" alt="promo">
+                <p>Start your health journey with a <strong>FREE 1-month</strong></p>
+                <button class="claim-btn">Claim Now!</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h2>Healthy Menu</h2>
+                <div class="header-tools">
+                    <input type="text" placeholder="Search menu" class="search-input">
+                    <button class="add-menu-btn">+ Add Menu</button>
+                </div>
+            </header>
+
+            <section class="featured-card">
+                <div class="feat-img">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" alt="Turkey">
+                </div>
+                <div class="feat-info">
+                    <span class="tag lunch">Lunch</span>
+                    <h3>Grilled Turkey Breast with Steamed Asparagus</h3>
+                    <div class="feat-meta">
+                        <span>Difficulty: <strong>Medium</strong></span>
+                        <span>Cook: <strong>10 min</strong></span>
+                    </div>
+                    <button class="main-btn">Add to Meal Plan</button>
+                </div>
+            </section>
+
+            <section class="all-menu">
+                <div class="list-header">
+                    <h4>All Menu</h4>
+                    <div class="filters">
+                        <span class="f-item active">All</span>
+                        <span class="f-item">Breakfast</span>
+                        <span class="f-item">Lunch</span>
+                    </div>
+                </div>
+
+                <article class="food-item">
+                    <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=200" alt="Avocado">
+                    <div class="food-details">
+                        <span class="tag breakfast">Breakfast</span>
+                        <h5>Avocado Toast with Poached Egg</h5>
+                        <p>320 kcal • 30g carbs • 14g protein</p>
+                        <div class="health-dots">
+                            <span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span>
+                        </div>
+                    </div>
+                    <button class="add-btn">Add to Plan</button>
+                </article>
+            </section>
+        </main>
+
+        <aside class="right-panel">
+            <div class="user-profile">
+                <img src="https://ui-avatars.com/api/?name=Adam+V" alt="user">
+                <span>Adam Vasylenko</span>
+            </div>
+
+            <h5>Popular Menu</h5>
+            <div class="mini-item">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=100" alt="salad">
+                <div>
+                    <h6>Greek Salad</h6>
+                    <small>Lunch • 4.9/5</small>
+                </div>
+            </div>
+
+            <h5 class="mt-40">Recommended</h5>
+            <div class="mini-item">
+                <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=100" alt="oatmeal">
+                <div>
+                    <h6>Oatmeal with Berries</h6>
+                    <small>Breakfast • 350 kcal</small>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+</body>
+</html>
