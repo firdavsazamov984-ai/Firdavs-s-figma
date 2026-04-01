@@ -1,0 +1,152 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#f6f8f3;}
+
+.layout{display:flex;}
+
+/* SIDEBAR */
+.sidebar{
+width:240px;
+background:#eef3e8;
+padding:20px;
+}
+
+.menu{list-style:none;margin-top:20px;}
+.menu li{
+padding:10px;
+margin-bottom:10px;
+border-radius:10px;
+}
+.menu li.active{background:#bfe28a;}
+
+.promo{
+margin-top:40px;
+background:#ffc85a;
+padding:15px;
+border-radius:12px;
+text-align:center;
+}
+
+/* MAIN */
+.main{flex:1;padding:20px;}
+
+/* HEADER */
+.header{
+display:flex;
+justify-content:space-between;
+margin-bottom:20px;
+}
+
+/* STATS */
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+margin-bottom:20px;
+}
+
+.stat{
+display:flex;
+gap:10px;
+padding:15px;
+border-radius:12px;
+align-items:center;
+}
+
+.green{background:#c9f2a8;}
+.yellow{background:#ffe08a;}
+.orange{background:#ffc37a;}
+.gray{background:#e4e4e4;}
+
+/* FILTER */
+.filter{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.filter input{
+flex:1;
+padding:8px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+.filter button{
+padding:8px 12px;
+border:none;
+border-radius:8px;
+background:#ddd;
+}
+
+.filter .add{
+background:#a3d977;
+}
+
+/* TABLE */
+.table{
+background:white;
+border-radius:12px;
+overflow:hidden;
+}
+
+.row{
+display:grid;
+grid-template-columns:1fr 1fr 2fr 1fr 1fr 1fr;
+padding:12px;
+border-bottom:1px solid #eee;
+}
+
+.head{
+background:#f1f1f1;
+font-weight:bold;
+}
+
+.badge{
+padding:4px 8px;
+border-radius:8px;
+font-size:12px;
+}
+
+.status{
+padding:4px 8px;
+border-radius:8px;
+font-size:12px;
+}
+
+.good{background:#d9f7be;}
+.ok{background:#ffe08a;}
+.bad{background:#ffd6d6;}
+
+/* PAGINATION */
+.pagination{
+margin-top:15px;
+}
+
+.pagination span{
+padding:6px 10px;
+background:#eee;
+margin-right:5px;
+border-radius:6px;
+}
+
+.pagination .active{
+background:#a3d977;
+}
+
+/* FOOTER */
+.footer{
+margin-top:20px;
+color:#888;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.sidebar{display:none;}
+
+.stats{grid-template-columns:1fr 1fr;}
+
+.row{
+grid-template-columns:1fr 1fr;
+gap:5px;
+}
+}

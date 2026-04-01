@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nutrigo Food Diary</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <h2 class="logo"><i class="fa-solid fa-bowl-food"></i> Nutrigo</h2>
+
+  <ul class="menu">
+    <li><i class="fa-solid fa-chart-line"></i> Dashboard</li>
+    <li><i class="fa-solid fa-calendar"></i> Calendar</li>
+    <li><i class="fa-solid fa-message"></i> Messages</li>
+    <li><i class="fa-solid fa-utensils"></i> Healthy Menu</li>
+    <li><i class="fa-solid fa-list"></i> Meal Plan</li>
+    <li class="active"><i class="fa-solid fa-book"></i> Food Diary</li>
+    <li><i class="fa-solid fa-chart-pie"></i> Progress</li>
+    <li><i class="fa-solid fa-dumbbell"></i> Exercises</li>
+  </ul>
+
+  <div class="promo">
+    <p>FREE access</p>
+    <button>Claim Now</button>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Food Diary</h1>
+
+  <div class="header-right">
+    <i class="fa-solid fa-bell"></i>
+    <div class="user">Adam</div>
+  </div>
+</div>
+
+<!-- TOP STATS -->
+<div class="stats">
+
+  <div class="stat green">
+    <i class="fa-solid fa-fire"></i>
+    <div>
+      <p>Total Calories</p>
+      <h3>12,615 kcal</h3>
+    </div>
+  </div>
+
+  <div class="stat yellow">
+    <i class="fa-solid fa-bread-slice"></i>
+    <div>
+      <p>Total Carbs</p>
+      <h3>2,100 g</h3>
+    </div>
+  </div>
+
+  <div class="stat orange">
+    <i class="fa-solid fa-drumstick-bite"></i>
+    <div>
+      <p>Total Proteins</p>
+      <h3>498 g</h3>
+    </div>
+  </div>
+
+  <div class="stat gray">
+    <i class="fa-solid fa-droplet"></i>
+    <div>
+      <p>Total Fats</p>
+      <h3>285 g</h3>
+    </div>
+  </div>
+
+</div>
+
+<!-- FILTER -->
+<div class="filter">
+  <input placeholder="Search menu">
+  <button><i class="fa-solid fa-filter"></i> Filter</button>
+  <button class="add">+ Add</button>
+</div>
+
+<!-- TABLE -->
+<div class="table">
+
+  <div class="row head">
+    <span>Date</span>
+    <span>Meal</span>
+    <span>Menu</span>
+    <span>Calories</span>
+    <span>Protein</span>
+    <span>Status</span>
+  </div>
+
+  <!-- ROW -->
+  <div class="row">
+    <span>2026-04-01</span>
+    <span><span class="badge green">Breakfast</span></span>
+    <span>Eggs with Toast</span>
+    <span>300</span>
+    <span>20g</span>
+    <span class="status good">Energized</span>
+  </div>
+
+  <div class="row">
+    <span>2026-04-01</span>
+    <span><span class="badge yellow">Lunch</span></span>
+    <span>Chicken Wrap</span>
+    <span>450</span>
+    <span>30g</span>
+    <span class="status ok">Satisfied</span>
+  </div>
+
+  <div class="row">
+    <span>2026-04-01</span>
+    <span><span class="badge orange">Dinner</span></span>
+    <span>Burger</span>
+    <span>700</span>
+    <span>40g</span>
+    <span class="status bad">Guilty</span>
+  </div>
+
+</div>
+
+<!-- PAGINATION -->
+<div class="pagination">
+  <span class="active">1</span>
+  <span>2</span>
+  <span>3</span>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  Copyright © 2024 Nutrigo
+</div>
+
+</main>
+
+</div>
+
+</body>
+</html>
